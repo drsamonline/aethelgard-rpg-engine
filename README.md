@@ -2,6 +2,12 @@
 
 # ⚙️ Aethelgard RPG Engine
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="aethelgard-rpg-engine — A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games." width="100%">
+</p>
+<!-- visual:end -->
+
 **A dependency-free, vanilla-JavaScript engine for deep, single-player browser RPGs.**
 No build step, no dependencies, works offline — small modules loaded in script order behind one global (`window.Game`).
 

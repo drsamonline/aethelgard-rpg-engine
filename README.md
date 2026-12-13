@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="aethelgard-rpg-engine — A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only — the games it powers live in aethelgard-games." width="100%">
+  <img src="assets/readme/card.svg" alt="aethelgard-rpg-engine: A dependency-free vanilla-JavaScript engine for deep single-player browser RPGs. Engine only - the games it powers live in aethelgard-games." width="100%">
 </p>
 <!-- visual:end -->
 
